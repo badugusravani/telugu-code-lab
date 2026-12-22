@@ -1,0 +1,21 @@
+{
+  "slug": "kirana-shop-bill",
+  "title_en": "Kirana Shop Bill Total with Discount",
+  "title_te": "కిరాణా షాప్ బిల్లు మొత్తం మరియు డిస్కౌంట్",
+  "track": "python",
+  "difficulty": "easy",
+  "concepts": ["functions", "conditionals", "arithmetic"],
+  "author_github": "badugusravani",
+  "hints_en": [
+    "First calculate the subtotal by adding price * quantity for every item in the list.",
+    "Apply the discount rules from highest threshold down: >= 1000 gives 10%, >= 500 gives 5%, otherwise 0%.",
+    "Return the final payable amount rounded to 2 decimal places using round(total, 2)."
+  ],
+  "hints_te": [
+    "మొదట ప్రతి వస్తువుకు price * quantity కలిపి సబ్‌టోటల్ (subtotal) లెక్కించండి.",
+    "డిస్కౌంట్ నియమాలను పెద్ద మొత్తం నుండి కిందకు చెక్ చేయండి: >= 1000 అయితే 10%, >= 500 అయితే 5%, లేకపోతే 0%.",
+    "చివరి బిల్లు మొత్తాన్ని round(total, 2) ఉపయోగించి రెండు దశాంశ స్థానాలకు గుండ్రంగా తిరిగి ఇవ్వండి."
+  ],
+  "common_mistake_en": "Checking >= 500 before >= 1000 gives a 1200 bill only a 5% discount instead of 10%.",
+  "common_mistake_te": ">= 1000 కంటే ముందు >= 500 చెక్ చేస్తే, 1200 బిల్లుకు 10% బదులు 5% డిస్కౌంట్ మాత్రమే వర్తిస్తుంది."
+}
