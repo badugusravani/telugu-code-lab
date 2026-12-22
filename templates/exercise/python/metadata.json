@@ -1,0 +1,19 @@
+{
+  "slug": "your-exercise-slug",
+  "title_en": "Short English Title",
+  "title_te": "చిన్న తెలుగు శీర్షిక",
+  "track": "python",
+  "difficulty": "easy",
+  "concepts": ["concept-1", "concept-2"],
+  "author_github": "your-github-username",
+  "hints_en": [
+    "First helpful hint without giving away the full answer.",
+    "Second helpful hint pointing to an edge case or method."
+  ],
+  "hints_te": [
+    "మొదటి సహాయక సూచన (పూర్తి జవాబు ఇవ్వకుండా).",
+    "రెండవ సహాయక సూచన (ముఖ్యమైన ఎడ్జ్ కేస్ లేదా పద్ధతి)."
+  ],
+  "common_mistake_en": "Describe one common mistake beginners make on this problem.",
+  "common_mistake_te": "ఈ సమస్యలో ప్రారంభకులు సాధారణంగా చేసే ఒక తప్పును వివరించండి."
+}

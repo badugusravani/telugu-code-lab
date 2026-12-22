@@ -1,0 +1,31 @@
+{
+  "slug": "canteen-orders",
+  "title_en": "Canteen Orders: Total Spent per Student",
+  "title_te": "క్యాంటీన్ ఆర్డర్లు: ప్రతి విద్యార్థి మొత్తం ఖర్చు",
+  "track": "sql",
+  "difficulty": "easy",
+  "concepts": ["GROUP BY", "SUM", "ORDER BY"],
+  "author_github": "badugusravani",
+  "order_matters": true,
+  "hints_en": [
+    "Multiply price * quantity inside SUM() to get each student's total spending.",
+    "Use GROUP BY student_name so all orders for the same student are combined.",
+    "Order by total_spent DESC, then student_name ASC to handle ties cleanly."
+  ],
+  "hints_te": [
+    "ప్రతి విద్యార్థి మొత్తం ఖర్చు కోసం SUM(price * quantity) ఉపయోగించండి.",
+    "ఒకే విద్యార్థి ఆర్డర్లన్నీ కలపడానికి GROUP BY student_name వాడండి.",
+    "టై వచ్చినప్పుడు సరిగ్గా చూపించడానికి ORDER BY total_spent DESC, student_name ASC వాడండి."
+  ],
+  "common_mistake_en": "Writing SUM(price) instead of SUM(price * quantity) ignores the number of plates ordered.",
+  "common_mistake_te": "SUM(price * quantity) బదులు SUM(price) రాస్తే ఆర్డర్ చేసిన ప్లేట్ల సంఖ్యను లెక్కలోకి తీసుకోదు.",
+  "expected_result": {
+    "columns": ["student_name", "total_spent"],
+    "rows": [
+      ["Divya", 190],
+      ["Anil", 120],
+      ["Kiran", 120],
+      ["Suresh", 50]
+    ]
+  }
+}

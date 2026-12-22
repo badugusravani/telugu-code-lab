@@ -1,0 +1,26 @@
+{
+  "slug": "your-sql-exercise-slug",
+  "title_en": "Short English Title",
+  "title_te": "చిన్న తెలుగు శీర్షిక",
+  "track": "sql",
+  "difficulty": "easy",
+  "concepts": ["WHERE", "ORDER BY"],
+  "author_github": "your-github-username",
+  "order_matters": false,
+  "hints_en": [
+    "First helpful SQL hint.",
+    "Second helpful SQL hint."
+  ],
+  "hints_te": [
+    "మొదటి సహాయక SQL సూచన.",
+    "రెండవ సహాయక SQL సూచన."
+  ],
+  "common_mistake_en": "Describe one common mistake beginners make on this SQL query.",
+  "common_mistake_te": "ఈ SQL క్వెరీలో ప్రారంభకులు సాధారణంగా చేసే ఒక తప్పును వివరించండి.",
+  "expected_result": {
+    "columns": ["col1", "col2"],
+    "rows": [
+      ["val1", 1]
+    ]
+  }
+}

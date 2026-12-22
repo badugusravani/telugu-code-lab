@@ -1,0 +1,30 @@
+{
+  "slug": "bus-pass-renewals",
+  "title_en": "Bus Pass Renewals Expiring This Month",
+  "title_te": "ఈ నెలలో గడువు ముగిసే బస్ పాస్ రెన్యువల్స్",
+  "track": "sql",
+  "difficulty": "medium",
+  "concepts": ["JOIN", "dates", "filtering"],
+  "author_github": "badugusravani",
+  "order_matters": true,
+  "hints_en": [
+    "JOIN students and bus_passes on student_id.",
+    "Filter expiry_date between '2026-12-01' and '2026-12-31' (inclusive) and status = 'active'.",
+    "Order by expiry_date ASC, student_name ASC so the earliest renewals appear first."
+  ],
+  "hints_te": [
+    "student_id ఆధారంగా students మరియు bus_passes టేబుళ్లను JOIN చేయండి.",
+    "expiry_date '2026-12-01' మరియు '2026-12-31' మధ్య ఉండాలి, మరియు status = 'active' అని ఫిల్టర్ చేయండి.",
+    "మొదట ముగిసే పాస్‌లు పైన కనిపించడానికి ORDER BY expiry_date ASC, student_name ASC వాడండి."
+  ],
+  "common_mistake_en": "Forgetting to filter status = 'active' mistakenly includes already-cancelled passes expiring in the same month.",
+  "common_mistake_te": "status = 'active' ఫిల్టర్ మర్చిపోతే, అదే నెలలో గడువు ముగిసే రద్దయిన (cancelled) పాస్‌లు కూడా వస్తాయి.",
+  "expected_result": {
+    "columns": ["student_name", "route_name", "expiry_date"],
+    "rows": [
+      ["Meena", "Secunderabad - JNTU", "2026-12-01"],
+      ["Ramesh", "Koti - LB Nagar", "2026-12-18"],
+      ["Kavya", "Ameerpet - Hitech City", "2026-12-31"]
+    ]
+  }
+}
