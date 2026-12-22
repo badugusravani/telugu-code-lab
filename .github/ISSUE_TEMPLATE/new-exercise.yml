@@ -1,0 +1,65 @@
+name: New Exercise Proposal
+description: Propose or claim a new bilingual (Telugu + English) Python or SQL exercise.
+title: "[Exercise] <track>: <short title>"
+labels: ["good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing to **Telugu Code Lab**!
+        Before opening a PR, please comment on an unclaimed issue to claim it so two people don't work on the same exercise.
+
+  - type: dropdown
+    id: track
+    attributes:
+      label: Track
+      options:
+        - python
+        - sql
+    validations:
+      required: true
+
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Difficulty
+      options:
+        - easy
+        - medium
+        - hard
+    validations:
+      required: true
+
+  - type: input
+    id: slug
+    attributes:
+      label: Proposed slug (lowercase-with-hyphens)
+      placeholder: e.g., auto-rickshaw-fare
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Real-world Indian context & problem idea
+      placeholder: Describe the scenario (kirana shop, bus pass, cricket, hostel, etc.) and what the learner will compute or query.
+    validations:
+      required: true
+
+  - type: input
+    id: concepts
+    attributes:
+      label: Concepts practiced
+      placeholder: e.g., dictionaries, loops, rounding
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: originality
+    attributes:
+      label: Originality & Rules
+      options:
+        - label: This exercise is completely original (not copied from LeetCode, HackerRank, courses, or other repos) and uses fictional data only.
+          required: true
+        - label: I will write, test, and understand my own solution (and honestly disclose any AI assistance in the PR).
+          required: true
