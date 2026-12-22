@@ -1,0 +1,21 @@
+{
+  "slug": "hostel-mess-split",
+  "title_en": "Hostel Mess Expense Split",
+  "title_te": "హాస్టల్ మెస్ ఖర్చుల విభజన",
+  "track": "python",
+  "difficulty": "easy",
+  "concepts": ["dictionaries", "rounding", "loops"],
+  "author_github": "badugusravani",
+  "hints_en": [
+    "Calculate the fair share per person as sum(expenses.values()) / len(expenses).",
+    "For each friend, their balance is round(paid - share, 2).",
+    "A positive balance means the friend should receive money; a negative balance means they owe money."
+  ],
+  "hints_te": [
+    "ఒక్కొక్కరి వాటాను sum(expenses.values()) / len(expenses) తో లెక్కించండి.",
+    "ప్రతి స్నేహితుడి బ్యాలెన్స్ = round(చెల్లించిన_డబ్బు - వాటా, 2).",
+    "పాజిటివ్ బ్యాలెన్స్ అయితే వారికి డబ్బు రావాలి; నెగటివ్ అయితే వారు ఇవ్వాల్సి ఉంటుంది."
+  ],
+  "common_mistake_en": "Subtracting paid from share instead of share from paid reverses who owes money and who gets paid back.",
+  "common_mistake_te": "paid - share బదులు share - paid చేస్తే, ఎవరు డబ్బు ఇవ్వాలి మరియు ఎవరికి రావాలి అనేది తారుమారవుతుంది."
+}
