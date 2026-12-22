@@ -1,0 +1,21 @@
+{
+  "slug": "cricket-scorecard",
+  "title_en": "Cricket Scorecard Top Scorer and Strike Rate",
+  "title_te": "క్రికెట్ స్కోర్‌కార్డ్ టాప్ స్కోరర్ మరియు స్ట్రైక్ రేట్",
+  "track": "python",
+  "difficulty": "medium",
+  "concepts": ["sorting", "aggregation", "dictionaries"],
+  "author_github": "badugusravani",
+  "hints_en": [
+    "Aggregate total runs and total balls per batter using a dictionary before computing strike rate.",
+    "Strike rate is (total_runs / total_balls) * 100. If total_balls is 0, set strike rate to 0.0.",
+    "Sort using key=lambda item: (-runs, -strike_rate, name) so ties break cleanly."
+  ],
+  "hints_te": [
+    "స్ట్రైక్ రేట్ లెక్కించే ముందు డిక్షనరీ ఉపయోగించి ప్రతి బ్యాటర్ మొత్తం పరుగులు మరియు బంతులను కలపండి.",
+    "స్ట్రైక్ రేట్ = (మొత్తం పరుగులు / మొత్తం బంతులు) * 100. మొత్తం బంతులు 0 అయితే స్ట్రైక్ రేట్ 0.0 గా తీసుకోండి.",
+    "టై వచ్చినప్పుడు సులభంగా తేల్చడానికి key=lambda item: (-runs, -strike_rate, name) వాడి సార్ట్ చేయండి."
+  ],
+  "common_mistake_en": "Dividing by balls without checking for zero causes a ZeroDivisionError when a batter has faced 0 balls.",
+  "common_mistake_te": "బ్యాటర్ 0 బంతులు ఆడినప్పుడు సున్నాతో భాగిస్తే ZeroDivisionError వస్తుంది."
+}
