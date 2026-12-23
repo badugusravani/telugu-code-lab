@@ -45,13 +45,14 @@ PYTHONPATH=src python3 -m telugu_code_lab.cli check canteen-orders my_orders.sql
 <!-- EXERCISE_INDEX_START -->
 | Track | Level | Slug | Title (English / తెలుగు) | Concepts | Author |
 | --- | --- | --- | --- | --- | --- |
+| `python` | `easy` | `college-club-members` | College Club Membership Set Operations / కళాశాల క్లబ్ సభ్యత్వ సెట్ ఆపరేషన్లు | sets, intersection, union, difference | @neelamsanthoshkumar |
 | `python` | `easy` | `hostel-mess-split` | Hostel Mess Expense Split / హాస్టల్ మెస్ ఖర్చుల విభజన | dictionaries, rounding, loops | @badugusravani |
 | `python` | `easy` | `kirana-shop-bill` | Kirana Shop Bill Total with Discount / కిరాణా షాప్ బిల్లు మొత్తం మరియు డిస్కౌంట్ | functions, conditionals, arithmetic | @badugusravani |
 | `python` | `medium` | `cricket-scorecard` | Cricket Scorecard Top Scorer and Strike Rate / క్రికెట్ స్కోర్‌కార్డ్ టాప్ స్కోరర్ మరియు స్ట్రైక్ రేట్ | sorting, aggregation, dictionaries | @badugusravani |
 | `sql` | `easy` | `canteen-orders` | Canteen Orders: Total Spent per Student / క్యాంటీన్ ఆర్డర్లు: ప్రతి విద్యార్థి మొత్తం ఖర్చు | GROUP BY, SUM, ORDER BY | @badugusravani |
 | `sql` | `medium` | `bus-pass-renewals` | Bus Pass Renewals Expiring This Month / ఈ నెలలో గడువు ముగిసే బస్ పాస్ రెన్యువల్స్ | JOIN, dates, filtering | @badugusravani |
 
-*Total exercises: 5*
+*Total exercises: 6*
 <!-- EXERCISE_INDEX_END -->
 
 To regenerate this table after adding exercises:

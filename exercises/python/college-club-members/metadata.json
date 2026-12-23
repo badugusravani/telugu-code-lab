@@ -1,0 +1,26 @@
+{
+    "author_github": "neelamsanthoshkumar",
+    "common_mistake_en": "Returning the raw sets instead of sorted lists makes the output order unpredictable, so tests comparing results may fail randomly.",
+    "common_mistake_te": "సార్ట్ చేసిన జాబితాలకు బదులుగా నేరుగా సెట్లనే తిరిగి ఇస్తే అవుట్‌పుట్ క్రమం ఊహించలేనిదిగా ఉంటుంది, కాబట్టి ఫలితాలను పోల్చే టెస్టులు యాదృచ్ఛికంగా ఫెయిల్ కావచ్చు.",
+    "concepts": [
+        "sets",
+        "intersection",
+        "union",
+        "difference"
+    ],
+    "difficulty": "easy",
+    "hints_en": [
+        "Convert both member lists to sets first; this also removes duplicate names automatically.",
+        "Use & for students in both clubs, - for students in only one club, and | for students in at least one club.",
+        "Sets have no fixed order, so wrap each result in sorted() to return a deterministic list."
+    ],
+    "hints_te": [
+        "ముందు రెండు సభ్యుల జాబితాలను సెట్లుగా మార్చండి; దీనివల్ల డూప్లికేట్ పేర్లు కూడా ఆటోమేటిక్‌గా తొలగిపోతాయి.",
+        "రెండు క్లబ్‌లలో ఉన్న విద్యార్థుల కోసం &, ఒక క్లబ్‌లో మాత్రమే ఉన్నవారి కోసం -, కనీసం ఒక క్లబ్‌లో ఉన్నవారి కోసం | వాడండి.",
+        "సెట్లకు నిర్దిష్ట క్రమం ఉండదు, కాబట్టి ప్రతి ఫలితాన్ని sorted() లో పెట్టి నిర్దిష్ట క్రమంలో ఉన్న జాబితాగా తిరిగి ఇవ్వండి."
+    ],
+    "slug": "college-club-members",
+    "title_en": "College Club Membership Set Operations",
+    "title_te": "కళాశాల క్లబ్ సభ్యత్వ సెట్ ఆపరేషన్లు",
+    "track": "python"
+}
