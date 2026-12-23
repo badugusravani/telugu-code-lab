@@ -70,6 +70,7 @@ Want to add a new bilingual Python or SQL exercise and get credited here? Read [
 Merged external contributors will be credited here as pull requests are reviewed and merged.
 
 - `@badugusravani` (maintainer & seed exercises)
+- `@neelamsanthoshkumar` (`college-club-members`, test-suite fix)
 
 ## License
 
