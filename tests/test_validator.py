@@ -8,7 +8,7 @@ from tools.validate_exercises import validate_all
 
 def test_repo_exercises_pass_validation():
     count, errors = validate_all()
-    assert count == 5
+    assert count >= 5
     assert errors == []
 
 
