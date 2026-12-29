@@ -1,0 +1,27 @@
+{
+  "slug": "upi-wallet-account",
+  "title_en": "UPI Wallet Account Class (OOP)",
+  "title_te": "UPI వాలెట్ ఖాతా క్లాస్ (OOP)",
+  "track": "python",
+  "difficulty": "hard",
+  "concepts": [
+    "oop",
+    "classes",
+    "methods",
+    "state-validation",
+    "exceptions"
+  ],
+  "author_github": "manho-oman",
+  "hints_en": [
+    "Validate the amount first in both deposit() and withdraw() — raise ValueError for zero or negative amounts before changing any state.",
+    "In withdraw(), check insufficient balance, the minimum balance rule (self.balance - amount < self.min_balance), and the daily limit before updating balance, spent_today, or transactions.",
+    "Only append a record to self.transactions after all validations pass so failed operations never corrupt the transaction history."
+  ],
+  "hints_te": [
+    "deposit() మరియు withdraw() రెండింటిలోనూ ముందుగా మొత్తాన్ని (amount) తనిఖీ చేయండి — సున్నా లేదా నెగటివ్ విలువలకు ఏ మార్పు చేయకుండానే ValueError ని raise చేయండి.",
+    "withdraw() లో balance, spent_today లేదా transactions మార్చే ముందు తక్కువ బ్యాలెన్స్, కనీస బ్యాలెన్స్ నియమం (self.balance - amount < self.min_balance), మరియు రోజువారీ పరిమితిని తనిఖీ చేయండి.",
+    "అన్ని తనిఖీలు పాస్ అయిన తర్వాతే self.transactions లో నమోదు చేయండి; అప్పుడు విఫలమైన లావాదేవీలు చరిత్రను పాడు చేయవు."
+  ],
+  "common_mistake_en": "Subtracting the amount from self.balance or appending to self.transactions before checking the minimum balance and daily limit leaves the account in an invalid state when an exception is raised.",
+  "common_mistake_te": "కనీస బ్యాలెన్స్ మరియు రోజువారీ పరిమితిని తనిఖీ చేయకముందే self.balance నుండి మొత్తాన్ని తీసివేయడం లేదా self.transactions లో జోడించడం వల్ల, exception వచ్చినప్పుడు ఖాతా తప్పు స్థితిలోకి వెళ్లిపోతుంది."
+}
