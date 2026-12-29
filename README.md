@@ -1,4 +1,5 @@
 # Telugu Code Lab · తెలుగు కోడ్ ల్యాబ్
+[![first-timers-only](https://img.shields.io/badge/first--timers--only-friendly-blue.svg?style=flat-square)](https://www.firsttimersonly.com/)
 
 A free, MIT-licensed, auto-graded **Python + SQL practice lab** for Telugu-speaking students and freshers. Every exercise is explained in **English and తెలుగు**, uses a familiar Indian context (kirana shop, hostel mess, bus pass, cricket scorecard, canteen), and runs locally using **only the Python standard library** — no `pip install` needed to practise!
 
