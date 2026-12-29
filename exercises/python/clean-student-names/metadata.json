@@ -1,0 +1,27 @@
+{
+    "author_github": "aitalkstelugu-ai",
+    "common_mistake_en": "Using only .strip().title() leaves extra spaces or tabs in the middle of a name (like \"kiran   reddy\" becoming \"Kiran   Reddy\"). Use ' '.join(name.split()).title() to collapse all inner whitespace.",
+    "common_mistake_te": "కేవలం .strip().title() మాత్రమే వాడితే పేరు మధ్యలో ఉన్న అదనపు స్పేసులు లేదా ట్యాబ్‌లు అలాగే ఉండిపోతాయి (ఉదా: \"kiran   reddy\" కాస్తా \"Kiran   Reddy\" అవుతుంది). మధ్యలో ఉన్న అన్ని ఖాళీలను ఒకే స్పేస్‌గా మార్చడానికి ' '.join(name.split()).title() వాడండి.",
+    "concepts": [
+        "strings",
+        "strip",
+        "split",
+        "title",
+        "loops"
+    ],
+    "difficulty": "easy",
+    "hints_en": [
+        "Calling name.split() without any arguments splits on any whitespace (spaces, tabs, newlines) and automatically removes leading, trailing, and repeated spaces.",
+        "Join the words back with ' '.join(parts), then call .title() to convert each word to Title Case.",
+        "Skip entries that become empty after splitting (such as \"\" or \"   \\t  \") so blank rows are excluded from the final list."
+    ],
+    "hints_te": [
+        "name.split() ను ఆర్గ్యుమెంట్స్ లేకుండా పిలిస్తే స్పేసులు, ట్యాబ్‌లు, న్యూలైన్‌ల వద్ద విభజించి, ముందు/వెనుక/మధ్యలో ఉన్న అదనపు ఖాళీలను ఆటోమేటిక్‌గా తొలగిస్తుంది.",
+        "విభజించిన పదాలను ' '.join(parts) తో తిరిగి కలిపి, ప్రతి పదాన్ని Title Case లోకి మార్చడానికి .title() వాడండి.",
+        "split() చేసిన తర్వాత ఖాళీగా మిగిలే పేర్లను (ఉదా: \"\" లేదా \"   \\t  \") విస్మరించండి, అప్పుడు తుది జాబితాలో ఖాళీ వరుసలు రావు."
+    ],
+    "slug": "clean-student-names",
+    "title_en": "Clean Student Name List",
+    "title_te": "విద్యార్థుల పేర్ల జాబితాను శుభ్రపరచడం",
+    "track": "python"
+}
