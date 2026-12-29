@@ -1,0 +1,31 @@
+name: PR Quality Checks
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+
+jobs:
+  check-exercise-rules:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Reject pytest imports in learner test_solution.py
+        run: |
+          if grep -rnE '^\s*(import\s+pytest|from\s+pytest\b)' exercises/ --include='test_solution.py'; then
+            echo "::error::test_solution.py must use Python stdlib only (no pytest imports)."
+            exit 1
+          fi
+
+      - name: Check PR description checkboxes
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          if ! echo "$PR_BODY" | grep -qiE '\[x\]'; then
+            echo "::warning::No PR template checkboxes appear to be checked yet."
+          fi
